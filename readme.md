@@ -4,6 +4,8 @@
 
 一个基于AI的剧本杀游戏系统，所有角色均由AI扮演。项目包含前端和后端两个部分，采用现代化技术栈构建。
 
+> 想先体验完整 8 阶段 AI 跑团与剧本编辑流程，无需本地部署，可直接 [在线试玩 jubensha-ai](https://socialistic.ai/zh/skill/jubensha-ai-game-master-fc23c6?utm_source=github&utm_medium=readme&utm_campaign=20260527-ai-text-adventure-makers&utm_content=hyperlink)。
+
 ## 🌟 项目特色
 
 - 🤖 **全AI角色扮演** - 所有角色均由AI驱动，具有独特背景和秘密
