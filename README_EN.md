@@ -4,6 +4,8 @@
 
 An AI-powered murder mystery game system where all characters are played by AI. The project consists of both frontend and backend components, built with modern technology stacks.
 
+> Want to try the full 8-stage AI murder mystery and script editing workflow without local setup? [Play jubensha-ai online](https://socialistic.ai/en/skill/jubensha-ai-game-master-fc23c6?utm_source=github&utm_medium=readme&utm_campaign=20260527-ai-text-adventure-makers&utm_content=hyperlink).
+
 ## 🌟 Key Features
 
 - 🤖 **Full AI Character Play** - All characters are driven by AI with unique backgrounds and secrets
